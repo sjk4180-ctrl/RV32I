@@ -1,0 +1,28 @@
+# Vivado
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+*.wdb
+
+# ModelSim / Questa
+work/
+transcript
+*.wlf
+modelsim.ini
+
+# Icarus / Verilator / waveforms
+*.vcd
+*.fst
+*.vvp
+obj_dir/
+
+# OS
+.DS_Store
+Thumbs.db
